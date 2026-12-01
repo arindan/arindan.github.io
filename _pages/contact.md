@@ -11,8 +11,8 @@ Please contact me if you would like to know more about our research or discuss a
 **Office address:**  
 Department of Climate Change  
 Indian Institute of Technology Hyderabad  
-Room No. 309, Academic Block B, Kandi  
-Sangareddy – 502284, Telangana, India  
+Room No. 309, 3rd Floor, Academic Block B  
+Kandi, Sangareddy – 502284, Telangana, India  
 
 **Email:** [arindan@cc.iith.ac.in](mailto:arindan@cc.iith.ac.in)
 
