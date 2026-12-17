@@ -1,6 +1,6 @@
 ---
 layout: page
-title: resources
+title:
 hide_title: true
 permalink: /resources/
 description: open-source code, datasets, and useful websites for cryosphere research
