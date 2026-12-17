@@ -1,6 +1,6 @@
 ---
 layout: page
-title: research
+title:
 hide_title: true
 permalink: /research/
 description: research sites, instruments, and tools
