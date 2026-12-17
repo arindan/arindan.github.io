@@ -1,6 +1,7 @@
 ---
 layout: page
 title: teaching
+hide_title: true
 permalink: /teaching/
 description:
 nav: true
