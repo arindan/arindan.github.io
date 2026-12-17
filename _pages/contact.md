@@ -1,6 +1,6 @@
 ---
 layout: page
-title:
+title: contact
 hide_title: true
 permalink: /contact/
 nav: true
