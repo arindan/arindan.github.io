@@ -4,7 +4,7 @@ title: teaching
 permalink: /teaching/
 description:
 nav: true
-nav_order: 3
+nav_order: 2
 ---
 
 - CC5420: [Cryosphere and Climate](/assets/course/CC5420%20Cryosphere%20and%20Climate%20-%20Brochure.pdf)  
