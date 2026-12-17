@@ -1,3 +1,0 @@
-body:has(a[href="/teaching/"].active) h1 {
-  display: none;
-}
