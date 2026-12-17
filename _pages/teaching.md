@@ -1,8 +1,8 @@
 ---
 layout: page
 title: courses
-permalink: /courses/
-description: Courses offered.
+permalink: /teaching/
+description:
 nav: true
 nav_order: 3
 ---
